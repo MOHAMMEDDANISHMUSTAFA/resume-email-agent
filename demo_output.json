@@ -1,0 +1,18 @@
+{
+  "timestamp": "2025-12-23T19:28:32.983924",
+  "resume_bullets": [
+    "- Applied Python, RAG pipelines to machine learning, delivering shipped scraping + RAG systems that increased lead quality and speed to insight.",
+    "- Applied Python, RAG pipelines to SQL, delivering shipped scraping + RAG systems that increased lead quality and speed to insight.",
+    "- Applied Python, RAG pipelines to feature engineering, delivering shipped scraping + RAG systems that increased lead quality and speed to insight.",
+    "- Applied Python, RAG pipelines to LLM/RAG experience, delivering shipped scraping + RAG systems that increased lead quality and speed to insight.",
+    "- Applied Python, RAG pipelines to data visualization, delivering shipped scraping + RAG systems that increased lead quality and speed to insight.",
+    "- 4+ years in AI & Data Engineering, aligned to Data Scientist."
+  ],
+  "ats_summary": "Data-driven professional with 4+ years in AI & Data Engineering, skilled in Python, RAG pipelines. Strong fit for Data Scientist, matching machine learning, SQL, feature engineering.",
+  "cover_letter": "Dear Jane Smith,\n\nI’m applying for the Data Scientist at TechCorp. With 4+ years in AI & Data Engineering,\nI have shipped scraping + RAG systems that increased lead quality and speed to insight and align with machine learning, SQL, feature engineering.\nI’d love to contribute and deliver quick wins in month one.\n\nRegards,\nMohammed Danish Mustafa\n(Tone: professional)",
+  "emails": {
+    "outreach": "Subject: Quick win for TechCorp\nHi Recruitment Team, I help teams deliver measurable ROI fast. Open to a 10-min chat?",
+    "follow_up": "Subject: Following up\nHi Recruitment Team, sharing a concise plan to hit goals at TechCorp. Thoughts?",
+    "thank_you": "Subject: Thank you\nHi Recruitment Team, appreciate the discussion. Here’s a summary + next steps."
+  }
+}

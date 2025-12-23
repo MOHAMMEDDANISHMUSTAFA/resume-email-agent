@@ -1,0 +1,5 @@
+# Guiding prompts (if you later wire to an LLM or template engine)
+- Focus bullets on measurable outcomes and mirror top JD requirements.
+- Keep ATS summary concise: skills + years + 3 strongest matches.
+- Cover letter: 3 short paragraphs (fit, proof, intent), no fluff.
+- Emails: one-liners with clear subject lines and a single ask.

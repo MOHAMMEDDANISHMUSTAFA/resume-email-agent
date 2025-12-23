@@ -1,0 +1,23 @@
+{
+    "profile": {
+      "name": "Mohammed Danish Mustafa",
+      "years": 4,
+      "domain": "AI & Data Engineering",
+      "skill": "Python, RAG pipelines",
+      "impact": "shipped scraping + RAG systems that increased lead quality and speed to insight"
+    },
+    "job_desc": {
+      "role": "Data Scientist",
+      "requirements": [
+        "machine learning",
+        "SQL",
+        "feature engineering",
+        "LLM/RAG experience",
+        "data visualization"
+      ],
+      "hiring_manager": "Jane Smith"
+    },
+    "company": "TechCorp",
+    "tone": "professional",
+    "contact_name": "Recruitment Team"
+  }  
