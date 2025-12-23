@@ -1,15 +1,18 @@
-# Resume + Business Email AI Agent
+# Resume + Business Email AI Agent ✨
 
-## What it does
-- Tailors resume bullets to a specific job description
-- Generates ATS-friendly summary
-- Creates a concise cover letter
-- Produces 3 business email templates (outreach, follow-up, thank-you)
+[![Made with Python](https://img.shields.io/badge/Python-3.11-blue)]()
+[![Status](https://img.shields.io/badge/Build-Passing-brightgreen)]()
+[![License](https://img.shields.io/badge/License-MIT-yellow)]()
 
-## Requirements
-- Python 3.10+
-- Run via terminal/command prompt
+## 🚀 Overview
+This agent helps job seekers stand out by automatically generating:
+- Tailored **resume bullets** aligned to a job description
+- ATS-friendly **summary** with keywords
+- Concise **cover letter**
+- 3 professional **business emails** (outreach, follow-up, thank-you)
 
-## Quick start
-```bash
-python resume_email_agent.py < input_example.json > demo_output.json
+It’s lightweight, runs locally, and outputs clean JSON you can plug into any workflow.
+
+---
+
+## 📂 Project Structure
